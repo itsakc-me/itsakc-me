@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/img/profile-banner.gif" alt="Animated pixel inspired terminal banner for Aditya Kumar" width="100%" />
+[![Animated Banner](assets/img/profile-banner.gif)](https://itsakc-me.github.io/itsakc-me/)
 
 <h1>Hi, <img src="assets/img/wave.gif" width="34" alt="Waving hand" />, I'm Aditya Kumar</h1>
 <h3>Web developer <img src="assets/img/role.gif" width="32" alt="Animated pixel robot" /> · Building <a href="https://reachorion.net">Reach Orion</a></h3>
