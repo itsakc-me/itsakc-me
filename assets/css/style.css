@@ -1,20 +1,20 @@
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap");
 
 :root {
-    --paper: #f7f4ec;
-    --paper-bright: #fffdf8;
-    --ink: #171b33;
-    --ink-soft: #454957;
-    --coral: #df6a48;
-    --copper: #9e644f;
-    --sage: #687079;
-    --line: rgba(23, 27, 51, 0.16);
-    --soft-ochre: #f7f4ec;
-    --powdered-cloud: #fffdf8;
-    --charcoal-umber: #171b33;
-    --blush-canyon: #df6a48;
-    --muted-amber: #9e644f;
-    --slate-sage: #687079;
+    --paper: #f1f2ec;
+    --paper-bright: #fbfcf7;
+    --ink: #172622;
+    --ink-soft: #45564f;
+    --coral: #bd634b;
+    --copper: #426b5c;
+    --sage: #718078;
+    --line: rgba(23, 38, 34, 0.14);
+    --soft-ochre: #f1f2ec;
+    --powdered-cloud: #fbfcf7;
+    --charcoal-umber: #172622;
+    --blush-canyon: #bd634b;
+    --muted-amber: #426b5c;
+    --slate-sage: #718078;
     --font-heading: "Playfair Display", serif;
     --font-body: "DM Sans", sans-serif;
     --font-accent: "Cormorant Garamond", serif;
@@ -568,6 +568,61 @@ footer {
     }
 }
 
+/* A quieter, more considered palette for the portfolio. */
+body {
+    background:
+        radial-gradient(circle at 82% 4%, rgba(189, 99, 75, 0.09), transparent 28rem),
+        radial-gradient(circle at 10% 55%, rgba(66, 107, 92, 0.06), transparent 25rem),
+        var(--paper);
+}
+
+nav {
+    border-bottom-color: var(--line);
+    background: rgba(241, 242, 236, 0.92);
+}
+
+.hero {
+    position: relative;
+}
+
+.hero-badge {
+    border-color: rgba(66, 107, 92, 0.3);
+    border-radius: 999px;
+    background: rgba(251, 252, 247, 0.65);
+}
+
+.card,
+.project-card,
+.testimonial-card,
+.contact-wrapper,
+.thanks-card,
+.reach-orion-card {
+    border-color: var(--line);
+    border-radius: 12px;
+    box-shadow: 0 18px 50px rgba(23, 38, 34, 0.055);
+}
+
+.skill-orb {
+    border-color: var(--line);
+    border-radius: 999px;
+    font-weight: 500;
+}
+
+.btn {
+    border-radius: 8px;
+    box-shadow: 0 5px 0 var(--ink);
+}
+
+.btn:hover {
+    box-shadow: 0 3px 0 var(--ink);
+}
+
+.reach-orion-heading,
+.reach-orion-stack,
+.reach-orion-advantage {
+    border-color: var(--line);
+}
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -601,8 +656,8 @@ footer {
 
 body {
     background:
-        radial-gradient(circle at 78% 12%, rgba(223, 106, 72, 0.12), transparent 28rem),
-        radial-gradient(circle at 12% 70%, rgba(104, 112, 121, 0.07), transparent 24rem),
+        radial-gradient(circle at 78% 12%, rgba(189, 99, 75, 0.09), transparent 28rem),
+        radial-gradient(circle at 12% 70%, rgba(66, 107, 92, 0.06), transparent 24rem),
         var(--paper);
 }
 
